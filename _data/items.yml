@@ -258,7 +258,7 @@
 - id: ioun-stone
   name: Ioun Stone
   description: |
-    *Wondrous item, Ioun stone (Rarity varies), (requires attunement)*
+    *Wondrous item, rarity varies, (requires attunement)*
 
     These crystalline stones always float in the air and must be within 3 feet of their owner to be of any use.
     When a character first attunes to a stone, they must hold it and then release it, whereupon it takes up a circling orbit 1-3 feet from their head.
@@ -380,3 +380,80 @@
   tags:
     - ruins of azlant
     - wand
+
+- id: defoliant
+  name: Defoliant
+  description: |
+    *Consumable*
+
+    This milky fluid can be mixed with water to quickly kill light and medium vegetation.
+    One flask of defoliant kills light brush and small trees in 50 5-foot squares.
+
+    - Light vegetation (anything but trees) dies within 1 hour and can be cleared at a rate of 10 minutes per 5-foot square (representing uprooting dead plants and breaking stumps into gravel-sized pieces), leaving barren ground.
+    - Medium vegetation (anything but massive trees) dies in 2 hours and can be cleared at a rate of 1 hour per 5-foot square.
+    - Massive trees can usually survive a single dose of defoliant, and using defoliant doesn’t make clearing them any easier.
+
+    Defoliant can be used as a weapon against plant creatures.
+    A direct hit with the undiluted fluid deals 1d8 hit points of damage, and inflicts disadvantage on Strength and Constitution saving throws for 10 rounds.
+    Plant creatures within 5 feet of the target take 1d6 hit point of damage.
+  tags:
+    - ruins of azlant
+    - consumable
+
+- id: star-candle
+  name: Star Candle
+  description: |
+    *Consumable*
+
+    When lit, this footlong wooden tube launches a flaming pyrotechnic 'candle' 5 feet every round for 4 rounds.
+    The projectiles deal 1 fire damage if they hit; on a critical hit, the target is also Blinded for 1 round.
+    The projectiles shed light as candles for 1 round in an area of 5 feet.
+  tags:
+    - ruins of azlant
+    - consumable
+
+- id: thunderstone
+  name: Thunderstone
+  description: |
+    *Consumable*
+
+    This small, sparkling stone emits a bright light and loud bang when shattered.
+
+    As an action, you can throw this stone up to 30 feet, shattering it on impact.
+    Make a ranged weapon attack with the stone, treating it as an improvised weapon.
+
+    On a hit, each creature within a 15-foot radius of the target must make a DC 14 Constitution saving throw.
+    On a failed save, a creature takes 1d4 thunder damage and is blinded and deafened for 1 minute.
+    On a successful save, the creature takes half as much damage and isn't blinded or deafened.
+
+    An affected creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.
+  tags:
+    - ruins of azlant
+    - consumable
+
+- id: shield-cloak
+  name: Shield Cloak
+  description: |
+    *Wondrous item, rarity varies*
+
+    This rough, grey cloak has sturdy edges held by seemingly reflective stitching.
+
+    As a bonus action, the wearer can grab the cloak's edges with a free hand to harden or soften them.
+    While hardened, the cloak functions as a shield.
+
+    While wearing the cloak and holding a shield, you can spend 1 minute meditating, after which the shield is destroyed, and the cloak permanently gains any magical properties the shield possessed, including attunement requirements, replacing any properties previously absorbed.
+  tags:
+    - ruins of azlant
+    - wondrous item
+
+- id: shield-cloak
+  name: Shield Cloak
+  description: |
+    *Wondrous item, rare, requires attunement*
+
+    These supple black boots provide a great deal of comfort and arch support.
+
+    While wearing these boots, your footsteps make no sound, you have Advantage on Stealth checks and have resistance to falling damage.
+  tags:
+    - ruins of azlant
+    - wondrous item

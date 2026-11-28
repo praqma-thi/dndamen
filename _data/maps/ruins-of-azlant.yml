@@ -10,6 +10,11 @@ locations:
     x: 47.2
     y: 25.5
     symbol: "📍"
+  - name: Harbinger's Dais
+    description: An enchanted dais repeating an ancient message.
+    x: 67.3
+    y: 28.8
+    symbol: "🏛️"
   - name: Almas
     description: Capital of Andoran, a six weeks voyage away.
     x: 92.0
