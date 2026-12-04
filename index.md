@@ -22,6 +22,7 @@ title: Home
 <section class="changelog" aria-labelledby="changelog-title">
   <h2 id="changelog-title">Changelog</h2>
   <ul>
+    <li><strong>2026-12-04</strong> — Added character backgrounds (RoA)</li>
     <li><strong>2026-11-09</strong> — Added Rise of the Runelords</li>
     <li><strong>2026-11-09</strong> — Added external links</li>
     <li><strong>2026-11-09</strong> — Added item database</li>

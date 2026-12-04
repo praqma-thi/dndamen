@@ -92,6 +92,7 @@
     {% assign player = site.data.players | where: "id", character.player_id | first %}
     <section
       class="character-panel{% unless character.status == 'alive' %} character-panel-inactive{% endunless %}"
+      data-character-panel
       id="character-panel-{{ character.id }}"
       aria-labelledby="character-name-{{ character.id }}">
       <header class="character-summary-header">
@@ -100,10 +101,21 @@
           {{ character.status }}
         </span>
       </header>
-      <div class="character-art-frame">
-        <img class="character-full-art" src="{{ character.art.full | relative_url }}" alt="{{ character.name }} full character art">
+      <div class="character-art-column">
+        <div class="character-art-frame">
+          <img class="character-full-art" src="{{ character.art.full | relative_url }}" alt="{{ character.name }} full character art">
+        </div>
+        <button
+          class="character-background-toggle"
+          type="button"
+          aria-controls="character-stats-{{ character.id }} character-background-{{ character.id }}"
+          aria-pressed="false"
+          data-background-toggle>Background</button>
       </div>
-      <div class="character-summary">
+      <div
+        class="character-summary"
+        id="character-stats-{{ character.id }}"
+        data-character-stats>
         <dl class="character-facts">
           <div><dt>Class</dt><dd>{{ character.statblock.class }}</dd></div>
           <div><dt>Subclass</dt><dd>{{ character.statblock.subclass }}</dd></div>
@@ -148,6 +160,14 @@
         </details>
         {% endif %}
       </div>
+      <section
+        class="npc-description character-background"
+        id="character-background-{{ character.id }}"
+        aria-label="{{ character.name }} background"
+        data-character-background
+        hidden>
+        <p>{{ character.background | default: "Shrouded in mystery." | escape | newline_to_br }}</p>
+      </section>
     </section>
   {% endfor %}
   {% for npc_pair in adventure_data.npcs %}
@@ -221,3 +241,4 @@
     {% endfor %}
   </style>
 </fieldset>
+<script src="{{ '/assets/js/character-background.js' | relative_url }}" defer></script>

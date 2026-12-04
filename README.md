@@ -11,7 +11,7 @@ Content is stored as YAML in `_data/`:
 - `adventures.yml` lists adventure slugs in navigation order.
 - Adventure-specific data lives in `_data/<adventure-slug>/`.
   - `adventure.yml` stores the adventure's name, description, logo and image gallery.
-  - `characters/<id>.yml` stores player character information.
+  - `characters/<id>.yml` stores player character information and an optional `background` text block.
   - `npcs/<id>.yml` stores NPC information.
   - `npc_groups.yml` defines NPC group names and their display order.
   - `sessions/<number>.yml` stores a session's activity log.
