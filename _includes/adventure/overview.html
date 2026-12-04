@@ -1,6 +1,7 @@
-{% assign adventure = site.data.adventures | where: "slug", page.adventure | first %}
-{% assign character_count = adventure.characters | size %}
-{% assign npc_count = adventure.npcs | size %}
+{% assign adventure_data = site.data[page.adventure] %}
+{% assign adventure = adventure_data.adventure %}
+{% assign character_count = adventure_data.characters | size %}
+{% assign npc_count = adventure_data.npcs | size %}
 
 <header class="adventure-intro">
   <h1>{{ adventure.name }}</h1>
@@ -9,9 +10,9 @@
     <div class="adventure-overview-copy">
       <p>{{ adventure.description }}</p>
       <nav class="adventure-actions" aria-label="Adventure pages">
-        <a class="session-logs-link" href="{{ '/adventures/' | append: adventure.slug | append: '/map/' | relative_url }}">Map</a>
-        <a class="session-logs-link" href="{{ '/adventures/' | append: adventure.slug | append: '/sessions/' | relative_url }}">Session logs</a>
-        <a class="session-logs-link" href="{{ '/adventures/' | append: adventure.slug | append: '/gallery/' | relative_url }}">Gallery</a>
+        <a class="session-logs-link" href="{{ '/adventures/' | append: page.adventure | append: '/map/' | relative_url }}">Map</a>
+        <a class="session-logs-link" href="{{ '/adventures/' | append: page.adventure | append: '/sessions/' | relative_url }}">Session logs</a>
+        <a class="session-logs-link" href="{{ '/adventures/' | append: page.adventure | append: '/gallery/' | relative_url }}">Gallery</a>
       </nav>
     </div>
   </div>
@@ -19,8 +20,8 @@
 
 <fieldset class="character-browser{% if character_count == 0 and npc_count == 0 %} character-browser-empty{% endif %}">
   <legend class="visually-hidden">Choose a player character or NPC</legend>
-  {% for character_id in adventure.characters %}
-    {% assign character = site.data.characters[adventure.slug][character_id] %}
+  {% for character_pair in adventure_data.characters %}
+    {% assign character = character_pair[1] %}
   <input
     class="character-radio"
     type="radio"
@@ -30,8 +31,8 @@
     aria-controls="character-panel-{{ character.id }}"
     {% if forloop.first %}checked{% endif %}>
   {% endfor %}
-  {% for npc_id in adventure.npcs %}
-    {% assign npc = site.data.npcs[adventure.slug][npc_id] %}
+  {% for npc_pair in adventure_data.npcs %}
+    {% assign npc = npc_pair[1] %}
   <input
     class="character-radio"
     type="radio"
@@ -47,8 +48,8 @@
       <section class="picker-category" aria-labelledby="player-picker-title">
         <h2 id="player-picker-title">Player Characters</h2>
         <div class="character-picker">
-        {% for character_id in adventure.characters %}
-          {% assign character = site.data.characters[adventure.slug][character_id] %}
+        {% for character_pair in adventure_data.characters %}
+          {% assign character = character_pair[1] %}
           <label class="character-tab{% unless character.status == 'alive' %} character-tab-inactive{% endunless %}" for="character-radio-{{ character.id }}">
             <img src="{{ character.art.headshot | relative_url }}" alt="" loading="lazy">
             <span>{{ character.name | split: " " | first }}</span>
@@ -58,23 +59,23 @@
       </section>
     {% endif %}
 
-    {% if adventure.npcs.size > 0 %}
+    {% if npc_count > 0 %}
     <section class="picker-category" aria-labelledby="npc-picker-title">
       <h2 id="npc-picker-title">NPCs</h2>
       <div class="character-picker">
-        {% capture npc_group_labels %}{% for npc_id in adventure.npcs %}{% assign npc = site.data.npcs[adventure.slug][npc_id] %}{{ npc.group | strip }}{% unless forloop.last %}|||{% endunless %}{% endfor %}{% endcapture %}
-        {% assign npc_groups = npc_group_labels | split: "|||" | uniq %}
-        {% for group in npc_groups %}
-        <h3 class="npc-group-divider">{{ group | strip | escape }}</h3>
-          {% for npc_id in adventure.npcs %}
-            {% assign npc = site.data.npcs[adventure.slug][npc_id] %}
-            {% assign npc_group = npc.group | strip %}
-            {% if npc_group == group %}
+        {% for group in adventure_data.npc_groups %}
+        <h3 class="npc-group-divider">{{ group.name | escape }}</h3>
+          {% capture npc_sort_keys %}{%- for npc_pair in adventure_data.npcs -%}{%- assign npc = npc_pair[1] -%}{%- if npc.group_id == group.id -%}{% if npc.leader %}0{% else %}1{% endif %}:{{ npc.id }}|{%- endif -%}{%- endfor -%}{% endcapture %}
+          {% assign npc_sort_keys = npc_sort_keys | split: "|" | sort %}
+          {% for npc_sort_key in npc_sort_keys %}
+            {% unless npc_sort_key == blank %}
+              {% assign npc_id = npc_sort_key | split: ":" | last %}
+              {% assign npc = adventure_data.npcs[npc_id] %}
         <label class="character-tab{% unless npc.status == 'alive' %} character-tab-inactive{% endunless %}" for="npc-radio-{{ npc.id }}">
           <img src="{{ npc.art.headshot | relative_url }}" alt="" loading="lazy">
           <span>{{ npc.name | split: " " | first }}</span>
         </label>
-            {% endif %}
+            {% endunless %}
           {% endfor %}
         {% endfor %}
       </div>
@@ -86,8 +87,8 @@
   </div>
 
   <div class="character-panels">
-  {% for character_id in adventure.characters %}
-    {% assign character = site.data.characters[adventure.slug][character_id] %}
+  {% for character_pair in adventure_data.characters %}
+    {% assign character = character_pair[1] %}
     {% assign player = site.data.players | where: "id", character.player_id | first %}
     <section
       class="character-panel{% unless character.status == 'alive' %} character-panel-inactive{% endunless %}"
@@ -149,8 +150,8 @@
       </div>
     </section>
   {% endfor %}
-  {% for npc_id in adventure.npcs %}
-    {% assign npc = site.data.npcs[adventure.slug][npc_id] %}
+  {% for npc_pair in adventure_data.npcs %}
+    {% assign npc = npc_pair[1] %}
     <section
       class="character-panel npc-panel{% unless npc.status == 'alive' %} character-panel-inactive{% endunless %}"
       id="npc-panel-{{ npc.id }}"
@@ -182,8 +183,8 @@
   </div>
 
   <style>
-    {% for character_id in adventure.characters %}
-      {% assign character = site.data.characters[adventure.slug][character_id] %}
+    {% for character_pair in adventure_data.characters %}
+      {% assign character = character_pair[1] %}
     #character-radio-{{ character.id }}:checked ~ .character-pickers label[for="character-radio-{{ character.id }}"] {
       color: #eee7d9;
       background: #242f39;
@@ -200,8 +201,8 @@
       display: grid;
     }
     {% endfor %}
-    {% for npc_id in adventure.npcs %}
-      {% assign npc = site.data.npcs[adventure.slug][npc_id] %}
+    {% for npc_pair in adventure_data.npcs %}
+      {% assign npc = npc_pair[1] %}
     #npc-radio-{{ npc.id }}:checked ~ .character-pickers label[for="npc-radio-{{ npc.id }}"] {
       color: #eee7d9;
       background: #242f39;

@@ -1,11 +1,11 @@
-{% assign adventure = site.data.adventures | where: "slug", page.adventure | first %}
+{% assign adventure = site.data[page.adventure].adventure %}
 {% assign gallery = adventure["art-gallery"] %}
 {% assign gallery_count = gallery | size %}
 
 <header class="gallery-heading" id="gallery">
   <p class="eyebrow">{{ adventure.name }}</p>
   <h1>Gallery</h1>
-  <a class="adventure-return" href="{{ '/adventures/' | append: adventure.slug | append: '/' | relative_url }}">← Return to adventure</a>
+  <a class="adventure-return" href="{{ '/adventures/' | append: page.adventure | append: '/' | relative_url }}">← Return to adventure</a>
 </header>
 
 {% if gallery_count > 0 %}

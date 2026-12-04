@@ -1,0 +1,51 @@
+name: Rise of the Runelords
+logo: /assets/rise-of-the-runelords/images/rise-of-the-runelords.png
+description: >
+  Five years after a tragic fire and spate of brutal murders, the people of Sandpoint eagerly anticipate the Swallowtail Festival to commemorate the consecration of the town's new temple.
+  At the height of the ceremony, disaster strikes!
+  In the days that follow, a sinister shadow settles over Sandpoint.
+  Rumors of goblin armies and wrathful monsters in forgotten ruins have set the populace on edge.
+  Now, Sandpoint's newest heroes must deal with treachery, goblins, and the rising threat of a forgotten empire.
+art-gallery:
+  - image: "/assets/rise-of-the-runelords/images/gallery/chrono-gang.png"
+    artist: "Damen"
+    title: "Chrono Gang"
+  - image: "/assets/rise-of-the-runelords/images/gallery/current-gang.png"
+    artist: "Damen"
+    title: "Current Gang"
+  - image: "/assets/rise-of-the-runelords/images/gallery/dimeon-underhold.png"
+    artist: "Damen"
+    title: "Dimeon - Underhold"
+  - image: "/assets/rise-of-the-runelords/images/gallery/friendly-fire.png"
+    artist: "Damen"
+    title: "Friendly Fire"
+  - image: "/assets/rise-of-the-runelords/images/gallery/gremling-gang.png"
+    artist: "Damen"
+    title: "Gremling Gang"
+  - image: "/assets/rise-of-the-runelords/images/gallery/kaela-ffvi.png"
+    artist: "Damen"
+    title: "Kaela FFVI"
+  - image: "/assets/rise-of-the-runelords/images/gallery/kaela.png"
+    artist: "Damen"
+    title: "Kaela"
+  - image: "/assets/rise-of-the-runelords/images/gallery/kaela-portrait.webp"
+    artist: "Damen"
+    title: "Kaela - Portrait"
+  - image: "/assets/rise-of-the-runelords/images/gallery/og-gang.png"
+    artist: "Damen"
+    title: "OG Gang"
+  - image: "/assets/rise-of-the-runelords/images/gallery/rannick-gang.png"
+    artist: "Damen"
+    title: "Rannick Gang"
+  - image: "/assets/rise-of-the-runelords/images/gallery/rowdy-gang.png"
+    artist: "Damen"
+    title: "Rowdy Gang"
+  - image: "/assets/rise-of-the-runelords/images/gallery/skye.png"
+    artist: "Damen"
+    title: "Skye"
+  - image: "/assets/rise-of-the-runelords/images/gallery/stickers.png"
+    artist: "Damen"
+    title: "Stickers"
+  - image: "/assets/rise-of-the-runelords/images/gallery/tiff.webp"
+    artist: "Damen"
+    title: "Tiff"

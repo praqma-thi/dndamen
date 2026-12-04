@@ -14,13 +14,14 @@
         <details name="topbar-menus">
           <summary>Adventures</summary>
           <div class="topbar-dropdown-panel">
-            {% for adventure in site.data.adventures %}
+            {% for adventure_slug in site.data.adventures %}
+              {% assign adventure = site.data[adventure_slug].adventure %}
             <section class="adventure-nav-group">
-              <a class="adventure-nav-name" href="{{ '/adventures/' | append: adventure.slug | append: '/' | relative_url }}">{{ adventure.name | escape }}</a>
+              <a class="adventure-nav-name" href="{{ '/adventures/' | append: adventure_slug | append: '/' | relative_url }}">{{ adventure.name | escape }}</a>
               <ul class="adventure-nav-links">
-                <li><a href="{{ '/adventures/' | append: adventure.slug | append: '/map/' | relative_url }}">Map</a></li>
-                <li><a href="{{ '/adventures/' | append: adventure.slug | append: '/sessions/' | relative_url }}">Session logs</a></li>
-                <li><a href="{{ '/adventures/' | append: adventure.slug | append: '/gallery/' | relative_url }}">Gallery</a></li>
+                <li><a href="{{ '/adventures/' | append: adventure_slug | append: '/map/' | relative_url }}">Map</a></li>
+                <li><a href="{{ '/adventures/' | append: adventure_slug | append: '/sessions/' | relative_url }}">Session logs</a></li>
+                <li><a href="{{ '/adventures/' | append: adventure_slug | append: '/gallery/' | relative_url }}">Gallery</a></li>
               </ul>
             </section>
             {% endfor %}

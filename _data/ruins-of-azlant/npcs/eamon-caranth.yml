@@ -1,0 +1,16 @@
+id: eamon-caranth
+name: Eamon Caranth
+role: Priest of Erastil
+group_id: colonist-second-wave
+folk: Aiuvarin
+subfolk: Aiudeen
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/eamon-caranth.png
+  full: /assets/ruins-of-azlant/images/npcs/eamon-caranth.png
+status: alive
+description: >
+  Eamon feels called to steer Talmandor's Bounty away from merely a fiscal enterprise and toward becoming a community where families will flourish.
+  He and Kurvis Nurpico bicker like an old married couple, but despite this, they are the best of friends.
+
+  Eamon spends his time among the colonists tending to their spiritual needs, wounds and assuaging their worries.
+  He has problems sleeping soundly, as quite a few nights are spent calming the tormented spirit of Sylas Weatherbee together with Kurvis.

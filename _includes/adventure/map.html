@@ -1,11 +1,12 @@
-{% assign adventure = site.data.adventures | where: "slug", page.adventure | first %}
-{% assign map_data = site.data.maps[page.adventure] %}
+{% assign adventure_data = site.data[page.adventure] %}
+{% assign adventure = adventure_data.adventure %}
+{% assign map_data = adventure_data.map %}
 {% assign location_count = map_data.locations | size %}
 
 <header class="map-heading">
   <p class="eyebrow">{{ adventure.name }}</p>
   <h1>Map</h1>
-  <a class="adventure-return" href="{{ '/adventures/' | append: adventure.slug | append: '/' | relative_url }}">← Return to adventure</a>
+  <a class="adventure-return" href="{{ '/adventures/' | append: page.adventure | append: '/' | relative_url }}">← Return to adventure</a>
 </header>
 
 {% if map_data.image %}
@@ -16,7 +17,7 @@
       {% assign pin_x = location.x | plus: 0 %}
     <details
       class="map-pin{% if pin_x >= 50 %} map-pin-label-left{% endif %}"
-      name="map-pins-{{ adventure.slug }}"
+      name="map-pins-{{ page.adventure }}"
       style="--pin-x: {{ location.x }}%; --pin-y: {{ location.y }}%;">
       <summary class="map-pin-symbol" aria-label="{{ location.name | escape }}">
         {{ location.symbol | default: "📍" | escape }}

@@ -1,7 +1,6 @@
 ---
 layout: default
 ---
-{% assign adventure = site.data.adventures | where: "slug", page.adventure | first %}
 {% case page.section %}
   {% when "overview" %}
     {% include adventure/overview.html %}

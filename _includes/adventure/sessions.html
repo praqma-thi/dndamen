@@ -1,11 +1,12 @@
-{% assign adventure = site.data.adventures | where: "slug", page.adventure | first %}
-{% assign logs = site.data.sessions[page.adventure] %}
+{% assign adventure_data = site.data[page.adventure] %}
+{% assign adventure = adventure_data.adventure %}
+{% assign logs = adventure_data.sessions %}
 {% assign log_count = logs | size %}
 
 <header class="session-log-heading">
   <p class="eyebrow">{{ adventure.name }}</p>
   <h1>Session Logs</h1>
-  <a class="adventure-return" href="{{ '/adventures/' | append: adventure.slug | append: '/' | relative_url }}">← Return to adventure</a>
+  <a class="adventure-return" href="{{ '/adventures/' | append: page.adventure | append: '/' | relative_url }}">← Return to adventure</a>
 </header>
 
 {% if log_count > 0 %}

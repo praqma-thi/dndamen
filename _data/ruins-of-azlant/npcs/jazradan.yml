@@ -1,0 +1,14 @@
+id: jazradan
+name: Unknown
+role: Speaker of the Dais
+group_id: ancient-azlant
+folk: Human
+subfolk: Azlanti
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/jazradan-headshot.png
+  full: /assets/ruins-of-azlant/images/npcs/jazradan.png
+status: dead
+description:
+  An enigmatic figure - likely of high authority - wearing black robes and a three-pointed helmet.
+
+  A dais playing a recorded message was discovered in the wilds of Ancorato.

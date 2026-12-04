@@ -1,0 +1,10 @@
+- id: companions
+  name: Companions
+- id: sandpoint
+  name: Sandpoint
+- id: magnimar
+  name: Magnimar
+- id: fort-rannick
+  name: Fort Rannick
+- id: villains
+  name: Villains

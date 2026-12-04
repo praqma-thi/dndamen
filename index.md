@@ -5,8 +5,9 @@ title: Home
 
 <section class="adventure-library">
   <div class="adventure-grid">
-    {% for adventure in site.data.adventures %}
-    <a class="adventure-card" href="{{ '/adventures/' | append: adventure.slug | append: '/' | relative_url }}">
+    {% for adventure_slug in site.data.adventures %}
+      {% assign adventure = site.data[adventure_slug].adventure %}
+    <a class="adventure-card" href="{{ '/adventures/' | append: adventure_slug | append: '/' | relative_url }}">
       <div class="adventure-card-art">
         <img src="{{ adventure.logo | relative_url }}" alt="">
       </div>

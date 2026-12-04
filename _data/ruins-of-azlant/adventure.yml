@@ -1,0 +1,31 @@
+name: Ruins of Azlant
+logo: /assets/ruins-of-azlant/images/ruins-of-azlant.png
+description: >
+  Thousands of years ago, a barrage of meteors rained down on Golarion, cutting short the remarkable human empire of Azlant while plunging the world into an era of darkness.
+  Since then, the shattered continent of Azlant has lured intrepid explorers to its broken shores, but few have the mettle to survive in the remains of this dangerous and mysterious land.
+  Now, a hopeful expedition has established a colony on one of the nearest islands across the sea, but danger has struck the fledgling settlement...
+art-gallery:
+  - image: "/assets/ruins-of-azlant/images/gallery/hangry.png"
+    artist: "Doppie"
+    title: "Hangry"
+  - image: "/assets/ruins-of-azlant/images/gallery/hangry-catch.png"
+    artist: "Doppie"
+    title: "Clockwork Capture"
+  - image: "/assets/ruins-of-azlant/images/gallery/subaya.png"
+    artist: "Damen"
+    title: "Subaya"
+  - image: "/assets/ruins-of-azlant/images/gallery/rheia.png"
+    artist: "Damen"
+    title: "Rheia"
+  - image: "/assets/ruins-of-azlant/images/gallery/hangry-prowl.png"
+    artist: "Doppie"
+    title: "Hangry prowls"
+  - image: "/assets/ruins-of-azlant/images/gallery/rheia-cast.jpg"
+    artist: "Damen"
+    title: "Rheia"
+  - image: "/assets/ruins-of-azlant/images/gallery/palacus.png"
+    artist: "Damen"
+    title: "Palacus"
+  - image: "/assets/ruins-of-azlant/images/gallery/seras.png"
+    artist: "Damen"
+    title: "Seras"
