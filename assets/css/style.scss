@@ -1216,6 +1216,11 @@ h2 {
   border-radius: 0.6rem;
 }
 
+.npc-panel .character-art-frame {
+  grid-column: 1;
+  grid-row: 2;
+}
+
 .character-background-toggle {
   width: 100%;
   padding: 0.65rem 1rem;
@@ -1490,6 +1495,7 @@ h2 {
 
   .character-summary-header,
   .character-art-column,
+  .npc-panel .character-art-frame,
   .character-summary,
   .character-background {
     grid-column: 1;
