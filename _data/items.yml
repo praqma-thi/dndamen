@@ -271,6 +271,14 @@
 
     Unfinished stones that lack their signature powerful magical imbuement.
     They function as any Ioun stone would, but do not impart any magical benefit.
+
+    **Emerald Ellipsoid**
+
+    Imbued with necromantic energy, this Ioun stone grants its owner 5 temporary hit points when they take a Long Rest, lasting until the stone is stowed or attunement is lost.
+
+    _Cracked_ - Grants the owner 2 temporary hit points instead.
+
+    _Flawed_ - Additionally grants vulnerability to radiant damage.
   tags:
   - ruins of azlant
   - wondrous item
@@ -457,3 +465,22 @@
   tags:
     - ruins of azlant
     - wondrous item
+
+- id: darkmantle-bandana
+  name: Darkmantle Bandana
+  description: |
+    This fragile bandana radiates questionable fashion choices, and smells mildly off-putting.
+
+    It can be worn over one's eyes, robbing the wearer their sight, but granting them 5 ft of blind-sight.
+  tags:
+    - ruins of azlant
+
+- id: anyas-special-jerky
+  name: Anya's Special Jerky
+  description: |
+    This hearty salted boar jerky is Anya Sandstrider's signature survival food.
+
+    Spending a minute chewing through a serving heals 1 Hit Point and provides Advantage on saving throws against poison for 1 hour.
+  tags:
+    - ruins of azlant
+    - consumable
