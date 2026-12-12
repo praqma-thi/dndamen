@@ -29,3 +29,6 @@ art-gallery:
   - image: "/assets/ruins-of-azlant/images/gallery/seras.png"
     artist: "Damen"
     title: "Seras"
+  - image: "/assets/ruins-of-azlant/images/gallery/hangry2.png"
+    artist: "Damen"
+    title: "Hangry"
