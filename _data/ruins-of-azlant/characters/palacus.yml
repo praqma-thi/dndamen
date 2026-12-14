@@ -9,8 +9,8 @@ status: alive
 deaths: []
 player_id: tinidiablo
 statblock:
-  level: 2
-  max_hp: 19
+  level: 4
+  max_hp: 38
   class: Warlock
   subclass: Pact of the Blade
   attributes:

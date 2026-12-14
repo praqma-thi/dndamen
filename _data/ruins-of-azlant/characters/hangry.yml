@@ -9,8 +9,8 @@ status: alive
 deaths: []
 player_id: doppie
 statblock:
-  level: 2
-  max_hp: 23
+  level: 4
+  max_hp: 48
   class: Barbarian
   subclass: Path of the Giant
   attributes:

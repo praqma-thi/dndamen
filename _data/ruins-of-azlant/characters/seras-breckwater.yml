@@ -9,8 +9,8 @@ status: alive
 deaths: []
 player_id: funkyman
 statblock:
-  level: 2
-  max_hp: 17
+  level: 4
+  max_hp: 36
   class: Alchemist
   subclass: Apothecary
   attributes:
