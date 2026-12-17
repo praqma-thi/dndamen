@@ -1,0 +1,16 @@
+id: daib-joiner
+name: Daib Joiner
+role: Easygoing Carpenter
+group_id: colonist-second-wave
+folk: Human
+subfolk: Avistani
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/daib-joiner.png
+  full: /assets/ruins-of-azlant/images/npcs/daib-joiner.png
+status: alive
+description:
+  Daib is a relaxed and unhurried carpenter, much to the frustration of some of his colleagues. He is - however - very skilled.
+
+  During the trip to the colony, he became romantically entwined with Jeanne Tamor.
+
+  Daib was attacked by a choker during the early days of the colony, though Jeanne repelled it with her fearsome martial prowess with a skillet.

@@ -1,0 +1,20 @@
+id: eliza-haniver
+name: Eliza Haniver
+role: Rogue Mentalist
+group_id: colonist-first-wave
+leader: false
+folk: Human
+subfolk: Avistani
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/eliza-haniver-headshot.png
+  full: /assets/ruins-of-azlant/images/npcs/eliza-haniver.png
+status: unknown
+description: >
+  While shy and reserved, Eliza was well received by other colonists as a kind and considerate woman.
+  In her free time, she enjoyed exploring the island in search for Azlanti artifacts and lore.
+
+  When the colony became beset by unrest, she was often seen arguing with Rayland.
+
+  The party encountered her at Spindelock Tower, where she appeared threatened and attacked the party after a brief exchange.
+
+  She escaped through the central water tank, and hasn't been seen since.

@@ -272,6 +272,11 @@
     Unfinished stones that lack their signature powerful magical imbuement.
     They function as any Ioun stone would, but do not impart any magical benefit.
 
+    **Ioun Torch**
+
+    A dull grey Ioun stone that has had continual flame cast upon it.
+    It retains the ability to float and orbit, and allows the bearer to carry light and still have their hands free.
+
     **Emerald Ellipsoid**
 
     Imbued with necromantic energy, this Ioun stone grants its owner 5 temporary hit points when they take a Long Rest, lasting until the stone is stowed or attunement is lost.
@@ -484,3 +489,51 @@
   tags:
     - ruins of azlant
     - consumable
+
+- id: stone-of-reserve
+  name: Stone of Reserve
+  description: |
+    *Wondrous item, rare, requires attunement*
+
+    A vibrant purple prism, brimming with potential.
+
+    **Reserve.** The stone stores spells cast into it, holding them until you use them.
+    The stone can store up to 3 levels worth of spells at a time.
+
+    Any creature can cast a spell of 1st through 3rd level into the stone by touching it as the spell is cast.
+    The spell has no effect, other than to be stored in the stone.
+    If the stone can't hold the spell, the spell is expended without effect.
+    The level of the slot used to cast the spell determines how much space it uses.
+
+    While attuned, you can cast any spell stored in it.
+    The spell uses the slot level, spell save DC, spell attack bonus, and spellcasting ability of the original caster, but is otherwise treated as if you cast the spell.
+    The spell cast from the stone is no longer stored in it, freeing up space.
+  tags:
+    - ruins of azlant
+    - wondrous item
+
+- id: soul-soap
+  name: Soul Soap
+  description: |
+    This small bar of coarse grey soap has tiny pieces of ash, coal, or hard earth embedded in it, making the use of the soap uncomfortable and leaving anyone washed with it as dirty as before.
+
+    Washing a creature with the soap requires water and takes 1 minute, after which the creature can attempt a new saving throw against any hostile ongoing mind-affecting effect currently affecting it.
+    Unwilling creatures must be pinned or otherwise made helpless before they can be washed.
+    The soap is sufficient to wash one creature.
+  tags:
+    - ruins of azlant
+    - consumable
+
+- id: seaborne-glaive
+  name: Seaborne Glaive
+  description: |
+    *Weapon (glaive), uncommon*
+
+    This menacing glaive is decorated with adornments of piscine creatures, and always feels wet to the touch.
+
+    You gain a +1 bonus to attack rolls and damage rolls made with this magic weapon.
+
+    This weapon grants you a swim speed of 30 ft., and does not suffer the regular penalties for underwater combat.
+  tags:
+    - ruins of azlant
+    - weapon

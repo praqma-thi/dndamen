@@ -1,0 +1,17 @@
+id: milo-cattenbury
+name: Milo Cattenbury
+role: Greying guard
+group_id: colonist-second-wave
+folk: Human
+subfolk: Avistani
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/milo-cattenbury.png
+  full: /assets/ruins-of-azlant/images/npcs/milo-cattenbury.png
+status: alive
+description:
+  Milo is a military man through and through; routine and discipline are his life.
+  He became rather self-aware of this once his hair started greying and joined the expedition in order to force some adventure and change into his life.
+
+  Milo is often found accompanying scholars, researchers and scouts around the island.
+
+  While having struggled with the natural dangers of Ancorato e.g. quicksand, his martial prowess has seen the colony well defended from Skum attacks.

@@ -6,9 +6,16 @@ leader: true
 folk: Human
 subfolk: Avistani
 art:
-  headshot: /assets/images/headshot-placeholder.svg
-  full: /assets/images/headshot-placeholder.svg
-status: unknown
+  headshot: /assets/ruins-of-azlant/images/npcs/rayland-arkley-headshot.png
+  full: /assets/ruins-of-azlant/images/npcs/rayland-arkley.png
+status: alive
 description: >
   Rayland Arkley is a retired military sergeant and designated leader of the first wave of colonists.
   He was elected as such due to his excellent discipline and leadership skills.
+
+  When unrest stirred amidst the colony, he ended up in a political power struggle with Eliza Haniver.
+  During an attempt to clear the air and discuss matters with Eliza, he blacked out.
+
+  He was rescued from Spindlelock Tower by the party, who discovered him with translucent skin and shattered memories.
+
+  Rayland is currently recovering, struggling to come to terms with recent events.

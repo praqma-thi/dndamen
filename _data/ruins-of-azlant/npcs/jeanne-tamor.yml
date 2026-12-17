@@ -1,0 +1,17 @@
+id: jeanne-tamor
+name: Jeanne Tamor
+role: Willful Tailor
+group_id: colonist-second-wave
+folk: Human
+subfolk: Avistani
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/jeanne-tamor.png
+  full: /assets/ruins-of-azlant/images/npcs/jeanne-tamor.png
+status: alive
+description:
+  Colonists often joke Jeanne could scare off a dragon with her glare alone.
+  She is stubborn, temperamental, a hard worker, and spends her free time lecturing those she believes to be slacking.
+
+  She does hold a soft spot for children and Daib, with whom she's gotten romantically entangled.
+
+  During one of the first nights at the colony, Jeanne repelled a choker with her trusty skillet.

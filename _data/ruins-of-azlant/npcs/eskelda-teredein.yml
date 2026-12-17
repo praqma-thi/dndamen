@@ -1,0 +1,16 @@
+id: eskelda-teredein
+name: Eskelda Teredein
+role: Wise Weaver
+group_id: colonist-second-wave
+leader: false
+folk: Human
+subfolk: Avistani
+art:
+  headshot: /assets/ruins-of-azlant/images/npcs/eskelda-teredein.png
+  full: /assets/ruins-of-azlant/images/npcs/eskelda-teredein.png
+status: alive
+description: >
+  Eskelda is a reserved weaver who enjoys spending time on her own.
+  Her family fled Cheliax for Andoran during the civil war, and has frequently relocated since.
+
+  While she is kind, her private nature, tendency to dabble in medicine and peculiar pet raven have the colony abuzz with rumors.
