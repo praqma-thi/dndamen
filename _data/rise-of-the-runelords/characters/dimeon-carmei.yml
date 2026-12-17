@@ -12,7 +12,7 @@ deaths:
 player_id: spek
 statblock:
   level: 5
-  max_hp: 10
+  max_hp: 33
   class: Rogue
   subclass: Arcane Trickster
   attributes:

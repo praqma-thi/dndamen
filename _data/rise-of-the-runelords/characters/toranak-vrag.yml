@@ -9,7 +9,7 @@ deaths: []
 player_id: meatjelly
 statblock:
   level: 5
-  max_hp: 10
+  max_hp: 60
   class: Paladin
   subclass: Oath of the Ancients
   attributes:

@@ -10,7 +10,7 @@ deaths: []
 player_id: drbosse
 statblock:
   level: 5
-  max_hp: 10
+  max_hp: 47
   class: Monk
   subclass: Open Hand
   attributes:
