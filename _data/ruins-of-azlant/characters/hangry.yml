@@ -14,7 +14,7 @@ statblock:
   class: Barbarian
   subclass: Path of the Giant
   attributes:
-    strength: 16
+    strength: 17
     dexterity: 14
     constitution: 16
     intelligence: 9

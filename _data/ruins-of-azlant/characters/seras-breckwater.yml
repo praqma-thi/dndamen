@@ -15,10 +15,10 @@ statblock:
   subclass: Apothecary
   attributes:
     strength: 10
-    dexterity: 13
+    dexterity: 15
     constitution: 14
-    intelligence: 16
-    wisdom: 13
+    intelligence: 15
+    wisdom: 16
     charisma: 11
     luck: 10
 background: |
